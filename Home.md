@@ -10,3 +10,7 @@
 ### notes
 - contracts are not associated to periods. instead, contracts
 are associated to users, and users are associated to periods.
+
+### check
+- contracts should not be changed if they have an <i>active</i> user
+linked to it.
